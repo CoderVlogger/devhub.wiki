@@ -10,8 +10,10 @@ Goal:
 
 Breakdown:
 
-- API endpoint to query a list of the links
+- Parse JSON with source links and regex for articles links [[mileston-v1.0.0] | [issue-#19]]
+- Crawl the source links to parse article links (based on regex) [[mileston-v1.0.0] | [issue-#20]]
 - Worker to parse article links from the given list of the sources
+- API endpoint to query a list of the links
 - Worker to index parsed list of the links
 - *Todo: List FE items*
 - *Todo: List UI items*
@@ -31,3 +33,7 @@ Breakdown:
 - API endpoint to get the stats of the given link
 - *Todo: List FE items*
 - *Todo: List UI items*
+
+[mileston-v1.0.0]: https://github.com/CoderVlogger/devhub/milestone/1
+[issue-#19]: https://github.com/CoderVlogger/devhub/issues/19
+[issue-#20]: https://github.com/CoderVlogger/devhub/issues/20
