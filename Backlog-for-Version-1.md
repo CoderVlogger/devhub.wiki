@@ -12,6 +12,8 @@ Breakdown:
 
 - Parse JSON with source links and regex for articles links [[mileston-v1.0.0] | [issue-#19]]
 - Crawl the source links to parse article links (based on regex) [[mileston-v1.0.0] | [issue-#20]]
+- Docker image for `be/devhub`
+- Docker image for end-to-end testing of `be/devhub`
 - Worker to parse article links from the given list of the sources
 - API endpoint to query a list of the links
 - Worker to index parsed list of the links
