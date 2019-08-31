@@ -1,5 +1,9 @@
 # Version 1
 
+- Owner: @KenanBek
+- Status: In Progress
+- Updated: 31/08/2019
+
 ### EPIC: Links page
 
 Goal:
