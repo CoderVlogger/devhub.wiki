@@ -1,0 +1,17 @@
+- https://dropboxtechblog.wordpress.com
+- https://labs.spotify.com/
+- https://www.twilio.com/blog/
+- https://hacks.mozilla.org
+- https://engineering.linkedin.com
+- https://code.fb.com/
+- https://github.blog/
+- https://eng.uber.com/
+- https://medium.com/airbnb-engineering
+- https://labs.spotify.com/
+- https://blog.booking.com/
+- https://blog.cloudera.com/
+- https://medium.com/@Pinterest_Engineering
+- https://news.ycombinator.com/
+- http://highscalability.com/
+- https://machinelearningmastery.com/blog/
+- https://open.buffer.com/
