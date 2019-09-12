@@ -14,8 +14,8 @@ Goal:
 
 Breakdown:
 
-- Parse JSON with source links and regex for articles links [[mileston-v1.0.0] | [issue-#19]]
-- Crawl the source links to parse article links (based on regex) [[mileston-v1.0.0] | [issue-#20]]
+- Parse JSON with source links and regex for articles links [[milestone-v1.0.0] | [issue-#19]]
+- Crawl the source links to parse article links (based on regex) [[milestone-v1.0.0] | [issue-#20]]
 - Docker image for `be/devhub`
 - Docker image for end-to-end testing of `be/devhub`
 - Auto tag commit with a version number (? - research on 'versioning for monorepos')
@@ -41,6 +41,6 @@ Breakdown:
 - *Todo: List FE items*
 - *Todo: List UI items*
 
-[mileston-v1.0.0]: https://github.com/CoderVlogger/devhub/milestone/1
+[milestone-v1.0.0]: https://github.com/CoderVlogger/devhub/milestone/1
 [issue-#19]: https://github.com/CoderVlogger/devhub/issues/19
 [issue-#20]: https://github.com/CoderVlogger/devhub/issues/20
