@@ -16,3 +16,4 @@
 - https://machinelearningmastery.com/blog/
 - https://open.buffer.com/
 - https://deliveroo.engineering/
+- https://www.mongodb.com/blog
