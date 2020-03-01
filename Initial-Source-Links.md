@@ -5,6 +5,7 @@
 - [+] http://highscalability.com/
 - [+] https://code.fb.com/
 - [+] https://engineering.linkedin.com
+- [+] https://engineering.linkedin.com/blog
 - https://www.twilio.com/blog/
 - https://eng.uber.com/
 - https://medium.com/airbnb-engineering
