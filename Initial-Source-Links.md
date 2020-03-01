@@ -8,9 +8,10 @@
 - [+] https://engineering.linkedin.com/blog
 - [+] https://www.twilio.com/blog/
 - [+] https://blog.discordapp.com/tagged/engineering
-- https://eng.uber.com/
-- https://medium.com/airbnb-engineering
-- https://blog.booking.com/
+- [+] https://eng.uber.com/
+- [+] https://medium.com/airbnb-engineering
+- [+] https://blog.booking.com/
+
 - https://blog.cloudera.com/
 - https://medium.com/@Pinterest_Engineering
 - https://machinelearningmastery.com/blog/
