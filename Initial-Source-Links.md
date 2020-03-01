@@ -2,9 +2,9 @@
 - [+] https://github.blog/
 - [+] https://dropboxtechblog.wordpress.com
 - [+] https://labs.spotify.com/
-- http://highscalability.com/
-- https://code.fb.com/
-- https://engineering.linkedin.com
+- [+] http://highscalability.com/
+- [+] https://code.fb.com/
+- [+] https://engineering.linkedin.com
 - https://www.twilio.com/blog/
 - https://eng.uber.com/
 - https://medium.com/airbnb-engineering
