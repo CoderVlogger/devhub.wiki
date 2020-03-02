@@ -12,13 +12,14 @@
 - [+] https://medium.com/airbnb-engineering
 - [+] https://blog.booking.com/
 - [+] https://netflixtechblog.com/
+- [+] https://blog.cloudera.com/
 
-- https://blog.cloudera.com/
-- https://medium.com/@Pinterest_Engineering
-- https://machinelearningmastery.com/blog/
-- https://open.buffer.com/
-- https://deliveroo.engineering/
-- https://www.mongodb.com/blog
-- https://blog.cloudflare.com/
+- [+] https://medium.com/@Pinterest_Engineering
+- [+] https://open.buffer.com/
+- [+] https://deliveroo.engineering/
+- [+] https://www.mongodb.com/blog
+- [+] https://blog.cloudflare.com/
 
-- https://news.ycombinator.com/
+- [???] https://news.ycombinator.com/
+- [???] reddit channels?
+- [RSS] https://machinelearningmastery.com/blog/
